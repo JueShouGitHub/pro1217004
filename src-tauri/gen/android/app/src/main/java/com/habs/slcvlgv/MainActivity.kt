@@ -1,4 +1,4 @@
-package com.erzzp.mdvrxx
+package com.habs.slcvlgv
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

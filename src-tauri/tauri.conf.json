@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "pro1217004",
+  "productName": "BirdNest",
   "version": "0.1.0",
-  "identifier": "com.erzzp.mdvrxx",
+  "identifier": "com.habs.slcvlgv",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1420",

@@ -1,8 +1,8 @@
 Tauri Android 签名信息
 ======================
 
-签名文件: iaxi.jks（与本文件同目录，项目根目录）
-keyAlias: hjuswpx
+签名文件: kmex.jks（与本文件同目录，项目根目录）
+keyAlias: rgqjsqiq
 storePassword: 123456
 keyPassword: 123456
 
