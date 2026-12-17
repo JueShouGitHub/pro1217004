@@ -1,0 +1,16 @@
+Tauri Android 签名信息
+======================
+
+签名文件: iaxi.jks（与本文件同目录，项目根目录）
+keyAlias: hjuswpx
+storePassword: 123456
+keyPassword: 123456
+
+脚本已自动完成以下 Android 配置（无需手动操作）：
+  1. 签名接入 —— src-tauri/gen/android/keystore.properties（storeFile 指向项目根目录的 jks）
+     + app/build.gradle.kts 的 signingConfigs.release（读取上述参数并接入 release 构建）
+  2. AD_ID 权限 —— AndroidManifest.xml 添加 com.google.android.gms.permission.AD_ID
+  3. installreferrer 依赖 —— app/build.gradle.kts 添加 com.android.installreferrer:installreferrer:2.2
+
+重要：`npx tauri android init` 会重新生成 gen/android 并覆盖以上全部配置；
+每次重新 init 后必须重新执行配置（重跑本脚本的配置逻辑，或手动接回上述三处）。
