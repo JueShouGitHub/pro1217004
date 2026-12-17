@@ -1,0 +1,15 @@
+[package]
+name = "tauri-plugin-adjust"
+version = "0.1.0"
+edition = "2021"
+links = "tauri-plugin-adjust"
+build = "build.rs"
+description = "Android Adjust SDK bridge for tauri-test-app"
+
+[build-dependencies]
+tauri-plugin = { version = "2", features = ["build"] }
+
+[dependencies]
+tauri = { version = "2", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

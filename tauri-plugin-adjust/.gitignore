@@ -1,0 +1,9 @@
+# Rust build output
+target/
+
+# Android build output
+android/build/
+
+dist/
+.gradle/
+.tauri/
